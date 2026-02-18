@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+
+@font-face {
+    font-family: poppins;
+    src: url(font/Poppins/Poppins-Bold.ttf);
+}
+
+@font-face {
+    font-family: poppins semi;
+    src: url(font/Poppins/Poppins-SemiBold.ttf);
+}
+
+
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: rgba(220, 212, 197, 1);
+    padding: 10px;
+}
+
+.todo_app {
+    width: 100%;
+    max-width: 540px;
+    background: white;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+    filter: drop-shadow(1px 2px 3px #2121214d);
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+}
+
+button {
+    border: none;
+    outline: none;
+    padding: 12px 30px;
+    background: rgba(35, 185, 35, 0.954);
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+
+#clear_all {
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    background: #919192;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 40px;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: rgb(9, 143, 9);
+}
+
+ul li,
+.option_text {
+    list-style: none;
+    font-size: 15px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+    font-family: poppins semi;
+
+}
+
+li {
+    background-color: #ece6e6;
+    border-radius: 20px;
+    margin: 10px 0px;
+    filter: drop-shadow(1px 2px 3px #2121216e);
+
+}
+
+ul li::before {
+    content: '';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(img/unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+}
+
+
+ul li.checked {
+    color: #555;
+    text-decoration: line-through;
+    transform: scale(0.98);
+    transition: all 0.3s ease;
+}
+
+ul li.checked::before {
+    background-image: url(img/checked.png);
+}
+
+ul li .delete {
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+}
+
+ul li .delete:hover {
+    background: #930f0f7a;
+}
+
+ul li {
+    animation: taskSlide 0.3s ease;
+    transition: all 0.3s ease;
+}
+
+@keyframes taskSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
