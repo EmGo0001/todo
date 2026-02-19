@@ -7,7 +7,6 @@ const dateOption = document.getElementById("date");
 const timeOption = document.getElementById("time");
 
 
-// Hvis input box er tom '' kommer der en alert hvor der står at man skal skrive noget
 function addTask(){
     if(inputBox.value === ''){
         alert("You have to write a task before adding!");
@@ -19,13 +18,14 @@ function addTask(){
         let span = document.createElement("span")
         span.classList.add("delete");
         span.innerHTML ="\u00d7";
-        if(dateOption !== ""){
+        li.dataset.id = crypto.randomUUID();
+        if(dateOption.value !== ""){
             const date = document.createElement("span");
             date.classList.add("option_text");
             date.textContent = dateOption.value;
             li.appendChild(date);
         }
-        if(timeOption.value =! ""){
+        if(timeOption.value !== ""){
             const time = document.createElement("span");
             time.classList.add("option_text");
             time.innerHTML = `Kl. ${timeOption.value}`;

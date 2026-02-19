@@ -56,6 +56,16 @@ input {
     padding: 10px;
 }
 
+.input_row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.option_text {
+    color: #555;
+}
+
 button {
     border: none;
     outline: none;
@@ -95,6 +105,8 @@ ul li,
 
 }
 
+
+
 li {
     background-color: #ece6e6;
     border-radius: 20px;
@@ -120,7 +132,6 @@ ul li::before {
 ul li.checked {
     color: #555;
     text-decoration: line-through;
-    transform: scale(0.98);
     transition: all 0.3s ease;
 }
 
